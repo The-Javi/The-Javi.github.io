@@ -37,7 +37,7 @@
   <figure class="project-image">
    <!-- <div class="placeholder">Photo: finished 2-ply top shell on the car</div> -->
     <img src="Top_shell_bulkheads.jpg" alt="Solar Car Shell">
-    <figcaption>Ribbing Layout on Top-Shell CAD</figcaption>
+    <figcaption>Bulkheads Layout on Top-Shell CAD</figcaption>
   </figure>
 
   <h2>Laminate Design</h2>
@@ -45,7 +45,7 @@
     The previous shell was a 3/core/3 carbon layup weighing over 100 lb. Laminate theory says most of
     that material wasn't doing anything — a thin skin is plenty for aero loads if it's held in shape.
     Composite FEA in ANSYS ACP let us iterate on ply schedule and bulkhead placement until a 2-ply
-    skin with internal bulkheads met the stiffness targets at 20 lb. It was the team's best shell
+    skin with internal bulkheads met the strain target at 20 lb. It was the team's best shell
     to date.
   </p>
 
@@ -59,8 +59,7 @@
   <p>
     A part this size needs a mold this size. We prepped a 5 × 17 ft EPS foam, negative mold by
     sanding it smooth, skimming it with thin spackle, sanding, priming, sanding, applying gel coat,
-    and sanding again — each pass chasing a tooling-quality surface that the carbon would pick up
-    exactly. Any ridge in the mold becomes a ridge in the part.
+    and sanding again, aiming for a 800 grit finish.
   </p>
 
   <figure class="project-image">
@@ -71,7 +70,7 @@
 
   <h2>Manufacturing</h2>
   <p>
-    Vacuum-bag wet layup: release agent on the mold, plies cut at offset angles for quasi-isotropic strenght, 
+    Vacuum-bag wet layup: release agent on the mold, plies cut at offset angles for quasi-isotropic properties, 
     resin and hardener mixed by a calculator we built to hit the right fiber-to-resin ratio
     by volume, each ply saturated with a squeegee, then peel ply, breather, tacky tape, bag, and
     vacuum for 24 hours. Respirators and gloves throughout.
@@ -104,7 +103,8 @@
   </p>
 
   <figure class="project-image">
-    <div class="placeholder">Photo: bonded sheet-metal doublers across the cracked bulkhead</div>
+    <!-- <div class="placeholder">Photo: bonded sheet-metal doublers across the cracked bulkhead</div> -->
+    <img src="steel_doubler.jpg" alt="Steel doubler">
     <figcaption>Field repair — bonded doublers bridging the cracked bulkhead</figcaption>
   </figure>
 
@@ -132,10 +132,9 @@
 
   <h2>Key Takeaways</h2>
   <ul>
-    <li>Stiffness comes from geometry, not bulk — the ribs did more than four plies of carbon</li>
-    <li>Tooling surface quality is the ceiling on part quality; budget as much time for the mold as for the part</li>
-    <li>Document the layup while it's fresh, including what went wrong</li>
-    <li>Under time pressure, reroute the load instead of rebuilding the structure</li>
+    <li>Stiffness comes from geometry, not bulk — the ribs did more than four plies of carbon + foam</li>
+    <li>Document everything so future members don't make the same mistakes </li>
+    <li>Design for redundancies or contingency</li>
     <li>When the CAD can't be trusted, measure the real part</li>
   </ul>
 
